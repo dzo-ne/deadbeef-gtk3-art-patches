@@ -1,5 +1,11 @@
 # DeaDBeeF GTK3 UI patches: media library & playlist cover art
 
+> **Merged upstream.** Both features shipped in DeaDBeeF 1.10.4
+> ([#3385](https://github.com/DeaDBeeF-Player/deadbeef/pull/3385) media library,
+> [#3384](https://github.com/DeaDBeeF-Player/deadbeef/pull/3384) playlist column).
+> This repository is no longer needed: install DeaDBeeF 1.10.4 or newer instead.
+> The patches below target older versions and are kept for reference only.
+
 Plug-and-play patch set for the DeaDBeeF GTK3 UI plugin. No local upstream checkout needed.
 
 - `patches/0001-medialib-cover-art-toggles.patch`: turns upstream's media library album art checkbox into a `None / Folders / Tracks / Folders and tracks` setting (`gtkui.show_medialib_covers`, still defaults to Folders), fixes leaked refs and stale results, and shares one artwork request per album for track rows.
